@@ -10,74 +10,7 @@
    "start": 1000.0
   }
  },
- "open": [
-  {
-   "book": "thrust",
-   "strategy": "thrust",
-   "coin": "BTC",
-   "event_t": 1795958400,
-   "entry": 59602.5,
-   "entry_t": 1795960854,
-   "lag_min": 5,
-   "usd": 100.0,
-   "exit_ts": 1796133654
-  },
-  {
-   "book": "thrust",
-   "strategy": "thrust",
-   "coin": "ETH",
-   "event_t": 1795958400,
-   "entry": 1651.25,
-   "entry_t": 1795960854,
-   "lag_min": 5,
-   "usd": 100.0,
-   "exit_ts": 1796133654
-  },
-  {
-   "book": "thrust",
-   "strategy": "thrust",
-   "coin": "SOL",
-   "event_t": 1795958400,
-   "entry": 71.5315,
-   "entry_t": 1795960854,
-   "lag_min": 5,
-   "usd": 100.0,
-   "exit_ts": 1796133654
-  },
-  {
-   "book": "thrust",
-   "strategy": "thrust",
-   "coin": "XRP",
-   "event_t": 1795958400,
-   "entry": 0.93912,
-   "entry_t": 1795960854,
-   "lag_min": 5,
-   "usd": 100.0,
-   "exit_ts": 1796133654
-  },
-  {
-   "book": "thrust",
-   "strategy": "thrust",
-   "coin": "BNB",
-   "event_t": 1795958400,
-   "entry": 553.085,
-   "entry_t": 1795960854,
-   "lag_min": 5,
-   "usd": 100.0,
-   "exit_ts": 1796133654
-  },
-  {
-   "book": "thrust",
-   "strategy": "thrust",
-   "coin": "DOGE",
-   "event_t": 1795958400,
-   "entry": 0.057261,
-   "entry_t": 1795960854,
-   "lag_min": 5,
-   "usd": 100.0,
-   "exit_ts": 1796133654
-  }
- ],
+ "open": [],
  "closed": [
   {
    "book": "micro",
@@ -168,6 +101,96 @@
    "exit_t": 1795879263,
    "ret": -0.01652,
    "pnl": -0.6883
+  },
+  {
+   "book": "thrust",
+   "strategy": "thrust",
+   "coin": "BTC",
+   "event_t": 1795958400,
+   "entry": 59602.5,
+   "entry_t": 1795960854,
+   "lag_min": 5,
+   "usd": 100.0,
+   "exit_ts": 1796133654,
+   "exit": 60532.5,
+   "exit_t": 1796133664,
+   "ret": 0.0141,
+   "pnl": 1.4103
+  },
+  {
+   "book": "thrust",
+   "strategy": "thrust",
+   "coin": "ETH",
+   "event_t": 1795958400,
+   "entry": 1651.25,
+   "entry_t": 1795960854,
+   "lag_min": 5,
+   "usd": 100.0,
+   "exit_ts": 1796133654,
+   "exit": 1697.95,
+   "exit_t": 1796133664,
+   "ret": 0.02678,
+   "pnl": 2.6782
+  },
+  {
+   "book": "thrust",
+   "strategy": "thrust",
+   "coin": "SOL",
+   "event_t": 1795958400,
+   "entry": 71.5315,
+   "entry_t": 1795960854,
+   "lag_min": 5,
+   "usd": 100.0,
+   "exit_ts": 1796133654,
+   "exit": 73.035,
+   "exit_t": 1796133664,
+   "ret": 0.01952,
+   "pnl": 1.9519
+  },
+  {
+   "book": "thrust",
+   "strategy": "thrust",
+   "coin": "XRP",
+   "event_t": 1795958400,
+   "entry": 0.93912,
+   "entry_t": 1795960854,
+   "lag_min": 5,
+   "usd": 100.0,
+   "exit_ts": 1796133654,
+   "exit": 0.948835,
+   "exit_t": 1796133664,
+   "ret": 0.00884,
+   "pnl": 0.8845
+  },
+  {
+   "book": "thrust",
+   "strategy": "thrust",
+   "coin": "BNB",
+   "event_t": 1795958400,
+   "entry": 553.085,
+   "entry_t": 1795960854,
+   "lag_min": 5,
+   "usd": 100.0,
+   "exit_ts": 1796133654,
+   "exit": 560.55,
+   "exit_t": 1796133664,
+   "ret": 0.012,
+   "pnl": 1.1997
+  },
+  {
+   "book": "thrust",
+   "strategy": "thrust",
+   "coin": "DOGE",
+   "event_t": 1795958400,
+   "entry": 0.057261,
+   "entry_t": 1795960854,
+   "lag_min": 5,
+   "usd": 100.0,
+   "exit_ts": 1796133654,
+   "exit": 0.058831,
+   "exit_t": 1796133664,
+   "ret": 0.02592,
+   "pnl": 2.5918
   }
  ],
  "seen": [
