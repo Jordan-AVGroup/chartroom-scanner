@@ -76,6 +76,50 @@
    "lag_min": 0,
    "usd": 100.0,
    "exit_ts": 1796453757
+  },
+  {
+   "book": "micro",
+   "strategy": "cascade",
+   "coin": "BTC",
+   "event_t": 1796290500,
+   "entry": 53656.5,
+   "entry_t": 1796292372,
+   "lag_min": 5,
+   "usd": 11.5,
+   "exit_ts": 1796378772
+  },
+  {
+   "book": "full",
+   "strategy": "cascade",
+   "coin": "BTC",
+   "event_t": 1796290500,
+   "entry": 53656.5,
+   "entry_t": 1796292372,
+   "lag_min": 5,
+   "usd": 41.56,
+   "exit_ts": 1796378772
+  },
+  {
+   "book": "full",
+   "strategy": "cascade",
+   "coin": "XRP",
+   "event_t": 1796290500,
+   "entry": 0.888215,
+   "entry_t": 1796292372,
+   "lag_min": 5,
+   "usd": 41.56,
+   "exit_ts": 1796378772
+  },
+  {
+   "book": "full",
+   "strategy": "cascade",
+   "coin": "INJ",
+   "event_t": 1796290500,
+   "entry": 5.8805,
+   "entry_t": 1796292372,
+   "lag_min": 5,
+   "usd": 41.56,
+   "exit_ts": 1796378772
   }
  ],
  "closed": [
@@ -278,6 +322,10 @@
   "thrust-1796278800-SOL",
   "thrust-1796278800-XRP",
   "thrust-1796278800-BNB",
-  "thrust-1796278800-DOGE"
+  "thrust-1796278800-DOGE",
+  "micro-1796290500-BTC",
+  "full-1796290500-BTC",
+  "full-1796290500-XRP",
+  "full-1796290500-INJ"
  ]
 }
