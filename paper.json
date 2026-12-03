@@ -351,6 +351,17 @@
    "lag_min": 5,
    "usd": 41.56,
    "exit_ts": 1796386856
+  },
+  {
+   "book": "full",
+   "strategy": "cascade",
+   "coin": "HYPE",
+   "event_t": 1796290500,
+   "entry": 58.742,
+   "entry_t": 1796303162,
+   "lag_min": 5,
+   "usd": 41.56,
+   "exit_ts": 1796389562
   }
  ],
  "closed": [
@@ -578,6 +589,7 @@
   "full-1796290500-ONDO",
   "full-1796290500-ARB",
   "full-1796290500-CRV",
-  "full-1796290500-kPEPE"
+  "full-1796290500-kPEPE",
+  "full-1796290500-HYPE"
  ]
 }
