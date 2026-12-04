@@ -6,7 +6,7 @@
    "start": 20.0
   },
   "full": {
-   "eq": 1013.460484270089,
+   "eq": 1017.0810386216602,
    "start": 1000.0
   }
  },
@@ -76,17 +76,6 @@
    "lag_min": 0,
    "usd": 100.0,
    "exit_ts": 1796453757
-  },
-  {
-   "book": "full",
-   "strategy": "cascade",
-   "coin": "HYPE",
-   "event_t": 1796290500,
-   "entry": 58.742,
-   "entry_t": 1796303162,
-   "lag_min": 5,
-   "usd": 41.56,
-   "exit_ts": 1796389562
   }
  ],
  "closed": [
@@ -644,6 +633,21 @@
    "exit_t": 1796386863,
    "ret": 0.02507,
    "pnl": 1.0417
+  },
+  {
+   "book": "full",
+   "strategy": "cascade",
+   "coin": "HYPE",
+   "event_t": 1796290500,
+   "entry": 58.742,
+   "entry_t": 1796303162,
+   "lag_min": 5,
+   "usd": 41.56,
+   "exit_ts": 1796389562,
+   "exit": 63.9475,
+   "exit_t": 1796389562,
+   "ret": 0.08712,
+   "pnl": 3.6206
   }
  ],
  "seen": [
