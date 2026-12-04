@@ -25,6 +25,7 @@ jobs:
         run: ./loop.sh
         env:
           IA_BARS: '1300'
+          ALERTS: ${{ vars.ALERTS }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: hand off to the next loop
         if: always()
