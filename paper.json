@@ -2,11 +2,11 @@
  "started": 1795646807,
  "books": {
   "micro": {
-   "eq": 19.93138127395648,
+   "eq": 19.23986068232266,
    "start": 20.0
   },
   "full": {
-   "eq": 997.5407830495383,
+   "eq": 993.4330756532221,
    "start": 1000.0
   }
  },
@@ -76,50 +76,6 @@
    "lag_min": 0,
    "usd": 100.0,
    "exit_ts": 1796453757
-  },
-  {
-   "book": "micro",
-   "strategy": "cascade",
-   "coin": "BTC",
-   "event_t": 1796290500,
-   "entry": 53656.5,
-   "entry_t": 1796292372,
-   "lag_min": 5,
-   "usd": 11.5,
-   "exit_ts": 1796378772
-  },
-  {
-   "book": "full",
-   "strategy": "cascade",
-   "coin": "BTC",
-   "event_t": 1796290500,
-   "entry": 53656.5,
-   "entry_t": 1796292372,
-   "lag_min": 5,
-   "usd": 41.56,
-   "exit_ts": 1796378772
-  },
-  {
-   "book": "full",
-   "strategy": "cascade",
-   "coin": "XRP",
-   "event_t": 1796290500,
-   "entry": 0.888215,
-   "entry_t": 1796292372,
-   "lag_min": 5,
-   "usd": 41.56,
-   "exit_ts": 1796378772
-  },
-  {
-   "book": "full",
-   "strategy": "cascade",
-   "coin": "INJ",
-   "event_t": 1796290500,
-   "entry": 5.8805,
-   "entry_t": 1796292372,
-   "lag_min": 5,
-   "usd": 41.56,
-   "exit_ts": 1796378772
   },
   {
    "book": "full",
@@ -544,6 +500,66 @@
    "exit_t": 1796133664,
    "ret": 0.02592,
    "pnl": 2.5918
+  },
+  {
+   "book": "micro",
+   "strategy": "cascade",
+   "coin": "BTC",
+   "event_t": 1796290500,
+   "entry": 53656.5,
+   "entry_t": 1796292372,
+   "lag_min": 5,
+   "usd": 11.5,
+   "exit_ts": 1796378772,
+   "exit": 50510.5,
+   "exit_t": 1796379053,
+   "ret": -0.06013,
+   "pnl": -0.6915
+  },
+  {
+   "book": "full",
+   "strategy": "cascade",
+   "coin": "BTC",
+   "event_t": 1796290500,
+   "entry": 53656.5,
+   "entry_t": 1796292372,
+   "lag_min": 5,
+   "usd": 41.56,
+   "exit_ts": 1796378772,
+   "exit": 50510.5,
+   "exit_t": 1796379053,
+   "ret": -0.06013,
+   "pnl": -2.4991
+  },
+  {
+   "book": "full",
+   "strategy": "cascade",
+   "coin": "XRP",
+   "event_t": 1796290500,
+   "entry": 0.888215,
+   "entry_t": 1796292372,
+   "lag_min": 5,
+   "usd": 41.56,
+   "exit_ts": 1796378772,
+   "exit": 0.81374,
+   "exit_t": 1796379053,
+   "ret": -0.08535,
+   "pnl": -3.5471
+  },
+  {
+   "book": "full",
+   "strategy": "cascade",
+   "coin": "INJ",
+   "event_t": 1796290500,
+   "entry": 5.8805,
+   "entry_t": 1796292372,
+   "lag_min": 5,
+   "usd": 41.56,
+   "exit_ts": 1796378772,
+   "exit": 6.1636,
+   "exit_t": 1796379053,
+   "ret": 0.04664,
+   "pnl": 1.9384
   }
  ],
  "seen": [
